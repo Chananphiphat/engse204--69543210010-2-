@@ -1,0 +1,4 @@
+/J A V A/demo/target/
+/NetBeans-Fs/target/
+*.class
+debug.log
