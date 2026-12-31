@@ -1,3 +1,4 @@
+
 import java.util.Arrays;
 import java.util.Scanner;
 
@@ -8,14 +9,6 @@ public class Fs {
         int[] num = new int[3];
         for (int i = 0; i < 3; i++) {
             num[i] = sc.nextInt();
-        }
-
-        for (int value : num) {
-            if (value < 1 || value > 100) {
-                System.err.println("ตัวเลขต้องอยู่ระหว่าง 1 ถึง 100");
-                sc.close();
-                return;
-            }
         }
 
         String order = sc.next();
